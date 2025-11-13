@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio profesional de [Tu Nombre] - Desarrolladora Web">
+    <title>Mi Portfolio Profesional</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Botón de menú móvil -->
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+        ☰
+    </button>
+
+    <!-- Navegación -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <h1 class="logo">Mi Portfolio</h1>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#sobre-mi" class="nav-link">Sobre Mí</a></li>
+                <li><a href="#habilidades" class="nav-link">Habilidades</a></li>
+                <li><a href="#proyectos" class="nav-link">Proyectos</a></li>
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Sección Hero/Inicio -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h2 class="hero-title">¡Hola! Soy <span class="highlight">[Tu Nombre]</span></h2>
+            <p class="hero-subtitle">Desarrolladora Web Frontend</p>
+            <p class="hero-description">
+                Creo experiencias web hermosas y funcionales con HTML, CSS y JavaScript
+            </p>
+            <a href="#proyectos" class="btn btn-primary">Ver mis proyectos</a>
+        </div>
+    </section>
+
+    <!-- Sección Sobre Mí -->
+    <section id="sobre-mi" class="section sobre-mi">
+        <div class="container">
+            <h2 class="section-title">Sobre Mí</h2>
+            <div class="sobre-mi-content">
+                <div class="sobre-mi-imagen">
+                    <img src="https://via.placeholder.com/300" alt="Foto de perfil" class="profile-img">
+                </div>
+                <div class="sobre-mi-texto">
+                    <p>
+                        ¡Hola! Soy una desarrolladora web apasionada por crear sitios web modernos 
+                        y funcionales. Me encanta aprender nuevas tecnologías y resolver problemas 
+                        creativos a través del código.
+                    </p>
+                    <p>
+                        Mi objetivo es crear experiencias digitales que no solo se vean bien, 
+                        sino que también sean accesibles y fáciles de usar para todos.
+                    </p>
+                    <div class="sobre-mi-info">
+                        <div class="info-item">
+                            <strong>Email:</strong> tunombre@email.com
+                        </div>
+                        <div class="info-item">
+                            <strong>Ubicación:</strong> Tu Ciudad, País
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Habilidades -->
+    <section id="habilidades" class="section habilidades">
+        <div class="container">
+            <h2 class="section-title">Mis Habilidades</h2>
+            <div class="habilidades-grid">
+                <div class="habilidad-card">
+                    <div class="habilidad-icon">🎨</div>
+                    <h3>HTML5</h3>
+                    <div class="barra-progreso">
+                        <div class="progreso" data-progreso="90"></div>
+                    </div>
+                    <p>Estructura semántica y accesible</p>
+                </div>
+                <div class="habilidad-card">
+                    <div class="habilidad-icon">💅</div>
+                    <h3>CSS3</h3>
+                    <div class="barra-progreso">
+                        <div class="progreso" data-progreso="85"></div>
+                    </div>
+                    <p>Diseño responsive y animaciones</p>
+                </div>
+                <div class="habilidad-card">
+                    <div class="habilidad-icon">⚡</div>
+                    <h3>JavaScript</h3>
+                    <div class="barra-progreso">
+                        <div class="progreso" data-progreso="75"></div>
+                    </div>
+                    <p>Interactividad y funcionalidad</p>
+                </div>
+                <div class="habilidad-card">
+                    <div class="habilidad-icon">📱</div>
+                    <h3>Responsive Design</h3>
+                    <div class="barra-progreso">
+                        <div class="progreso" data-progreso="90"></div>
+                    </div>
+                    <p>Adaptable a todos los dispositivos</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Proyectos -->
+    <section id="proyectos" class="section proyectos">
+        <div class="container">
+            <h2 class="section-title">Mis Proyectos</h2>
+            <div class="proyectos-grid">
+                <article class="proyecto-card">
+                    <div class="proyecto-imagen">
+                        <img src="https://via.placeholder.com/400x250" alt="Proyecto 1">
+                        <div class="proyecto-overlay">
+                            <a href="#" class="btn btn-small">Ver Proyecto</a>
+                        </div>
+                    </div>
+                    <div class="proyecto-info">
+                        <h3>Landing Page Moderna</h3>
+                        <p>Una página de aterrizaje responsive con diseño moderno y animaciones sutiles.</p>
+                        <div class="proyecto-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="proyecto-card">
+                    <div class="proyecto-imagen">
+                        <img src="https://via.placeholder.com/400x250" alt="Proyecto 2">
+                        <div class="proyecto-overlay">
+                            <a href="#" class="btn btn-small">Ver Proyecto</a>
+                        </div>
+                    </div>
+                    <div class="proyecto-info">
+                        <h3>Portfolio Creativo</h3>
+                        <p>Portfolio personal con galería de imágenes y efectos interactivos.</p>
+                        <div class="proyecto-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="proyecto-card">
+                    <div class="proyecto-imagen">
+                        <img src="https://via.placeholder.com/400x250" alt="Proyecto 3">
+                        <div class="proyecto-overlay">
+                            <a href="#" class="btn btn-small">Ver Proyecto</a>
+                        </div>
+                    </div>
+                    <div class="proyecto-info">
+                        <h3>App de Tareas</h3>
+                        <p>Aplicación web para gestionar tareas diarias con interfaz intuitiva.</p>
+                        <div class="proyecto-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contacto" class="section contacto">
+        <div class="container">
+            <h2 class="section-title">Contacto</h2>
+            <div class="contacto-content">
+                <div class="contacto-info">
+                    <h3>¡Hablemos!</h3>
+                    <p>¿Tienes un proyecto en mente? Me encantaría escuchar sobre él.</p>
+                    <div class="contacto-items">
+                        <div class="contacto-item">
+                            <span class="contacto-icon">📧</span>
+                            <div>
+                                <strong>Email</strong>
+                                <p>tunombre@email.com</p>
+                            </div>
+                        </div>
+                        <div class="contacto-item">
+                            <span class="contacto-icon">📱</span>
+                            <div>
+                                <strong>Teléfono</strong>
+                                <p>+34 123 456 789</p>
+                            </div>
+                        </div>
+                        <div class="contacto-item">
+                            <span class="contacto-icon">📍</span>
+                            <div>
+                                <strong>Ubicación</strong>
+                                <p>Tu Ciudad, España</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <form class="contacto-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 [Tu Nombre]. Todos los derechos reservados.</p>
+            <div class="social-links">
+                <a href="#" aria-label="LinkedIn">LinkedIn</a>
+                <a href="#" aria-label="GitHub">GitHub</a>
+                <a href="#" aria-label="Twitter">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón volver arriba -->
+    <button class="btn-volver-arriba" id="btnVolverArriba" aria-label="Volver arriba">
+        ↑
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
